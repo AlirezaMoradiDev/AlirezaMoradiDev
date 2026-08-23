@@ -12,6 +12,8 @@
 ![](https://github-readme-stats.vercel.app/api?username=AlirezaMoradiDev&theme=shadow_blue&hide_border=true&include_all_commits=false&count_private=true)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=AlirezaMoradiDev&theme=shadow_blue&hide_border=true)<br/>
 
+[![roadmap.sh](https://roadmap.sh/card/wide/667912abae5b6c41793a0f35?variant=dark&roadmaps=linux%2Cmachine-learning%2Cbackend%2Cleetcode)](https://roadmap.sh)
+
 ## Problem Solving Activity
 ![LeetCode state](https://stats.justsong.cn/api/leetcode?username=Alireza200411&theme=dark)
 
