@@ -53,3 +53,5 @@
   </a>
 </p>
 
+## Problem Solving Activity
+![LeetCode state](https://stats.justsong.cn/api/leetcode?username=Alireza200411&theme=dark)
