@@ -8,8 +8,48 @@
 
 - 🤝 I’m looking for help with [mini-AIChatBot](https://github.com/AlirezaMoradiDev/mini-AIChatBot)
 
-\<h3 align="left">Connect with me:\</h3> \<p align="left"> \</p>
 
-\<h3 align="left">Languages and Tools:\</h3> \<p align="left"> \<a href="[https://www.djangoproject.com/](https://www.djangoproject.com/)" target="\_blank" rel="noreferrer"> \<img src="[https://cdn.worldvectorlogo.com/logos/django.svg](https://cdn.worldvectorlogo.com/logos/django.svg)" alt="django" width="40" height="40"/> \</a> \<a href="[https://www.django-rest-framework.org/](https://www.django-rest-framework.org/)" target="\_blank" rel="noreferrer"> \<img src="[https://cdn.worldvectorlogo.com/logos/django-rest-framework.svg](https://cdn.worldvectorlogo.com/logos/django-rest-framework.svg)" alt="django-rest-framework" width="40" height="40"/> \</a> \<a href="[https://git-scm.com/](https://git-scm.com/)" target="\_blank" rel="noreferrer"> \<img src="[https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg](https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg)" alt="git" width="40" height="40"/> \</a> \<a href="[https://www.linux.org/](https://www.linux.org/)" target="\_blank" rel="noreferrer"> \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg)" alt="linux" width="40" height="40"/> \</a> \<a href="[https://www.mongodb.com/](https://www.mongodb.com/)" target="\_blank" rel="noreferrer"> \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg)" alt="mongodb" width="40" height="40"/> \</a> \<a href="[https://www.nginx.com](https://www.nginx.com)" target="\_blank" rel="noreferrer"> \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg)" alt="nginx" width="40" height="40"/> \</a> \<a href="[https://pandas.pydata.org/](https://pandas.pydata.org/)" target="\_blank" rel="noreferrer"> \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg)" alt="pandas" width="40" height="40"/> \</a> \<a href="[https://numpy.org/](https://numpy.org/)" target="\_blank" rel="noreferrer"> \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg)" alt="numpy" width="40" height="40"/> \</a> \<a href="[https://www.postgresql.org](https://www.postgresql.org)" target="\_blank" rel="noreferrer"> \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg)" alt="postgresql" width="40" height="40"/> \</a> \<a href="[https://www.python.org](https://www.python.org)" target="\_blank" rel="noreferrer"> \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" alt="python" width="40" height="40"/> \</a> \<a href="[https://www.postman.com/](https://www.postman.com/)" target="\_blank" rel="noreferrer"> \<img src="[https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg](https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg)" alt="postman" width="40" height="40"/> \</a> \<a href="[https://redis.io](https://redis.io)" target="\_blank" rel="noreferrer"> \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg)" alt="redis" width="40" height="40"/> \</a> \<a href="[https://www.sqlite.org/](https://www.sqlite.org/)" target="\_blank" rel="noreferrer"> \<img src="[https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg](https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg)" alt="sqlite" width="40" height="40"/> \</a> \</p>
+<h3 align="left">Languages and Tools:</h3>
 
-\<p>\<img align="center" src="[https://github-readme-streak-stats.herokuapp.com/?user=alirezamoradidev&](https://github-readme-streak-stats.herokuapp.com/?user=alirezamoradidev&)" alt="alirezamoradidev" />\</p>
+<p align="left">
+  <a href="https://www.python.org/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
+  </a>
+  <a href="https://www.djangoproject.com/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="45" height="45" alt="Django"/>
+  </a>
+  <a href="https://www.django-rest-framework.org/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/djangorest/djangorest-plain.svg" width="45" height="45" alt="DRF"/>
+  </a>
+  <a href="https://numpy.org/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="45" height="45" alt="NumPy"/>
+  </a>
+  <a href="https://pandas.pydata.org/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="45" height="45" alt="Pandas"/>
+  </a>
+  <a href="https://www.postgresql.org/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45" height="45" alt="PostgreSQL"/>
+  </a>
+  <a href="https://www.sqlite.org/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="45" height="45" alt="SQLite"/>
+  </a>
+  <a href="https://redis.io/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="45" height="45" alt="Redis"/>
+  </a>
+  <a href="https://www.mongodb.com/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="45" height="45" alt="MongoDB"/>
+  </a>
+  <a href="https://www.postman.com/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="45" height="45" alt="Postman"/>
+  </a>
+  <a href="https://git-scm.com/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
+  </a>
+  <a href="https://www.linux.org/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45" height="45" alt="Linux"/>
+  </a>
+  <a href="https://www.nginx.com/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="45" height="45" alt="Nginx"/>
+  </a>
+</p>
+
