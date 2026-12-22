@@ -53,5 +53,7 @@
   </a>
 </p>
 
+<a href="https://roadmap.sh"><img src="https://roadmap.sh/card/wide/667912abae5b6c41793a0f35?variant=dark&roadmaps=python%2Cpostgresql-dba%2Cgit-github%2Clinux" alt="roadmap.sh"/></a>
+
 ## Problem Solving Activity
 ![LeetCode state](https://stats.justsong.cn/api/leetcode?username=Alireza200411&theme=dark)
