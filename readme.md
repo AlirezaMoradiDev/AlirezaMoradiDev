@@ -1,6 +1,6 @@
 # Hi 👋, I'm Alireza
 
-\<h3 align="center">Computer Engineering student focused on Python Backend Development, specializing in Django and Django REST Framework. Experienced in building RESTful APIs, working with databases, and developing backend applications. Currently expanding my expertise in Data Science and Machine Learning, with a strong focus on practical projects and continuous learning.\</h3>
+<h3 align="left">Computer Engineering student focused on Python Backend Development, specializing in Django and Django REST Framework. Experienced in building RESTful APIs, working with databases, and developing backend applications. Currently expanding my expertise in Data Science and Machine Learning, with a strong focus on practical projects and continuous learning.</h3>
 
 - 🔭 I’m currently working on [olist-customer-intelligence](https://github.com/AlirezaMoradiDev/olist-customer-intelligence)
 
